@@ -123,4 +123,3 @@ print(a, b, c)
 side=int(input('enter the side '))
 print(f'square is {side*side}')
 
-
